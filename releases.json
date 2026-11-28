@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-28T15:31:57+00:00",
+ "checked_at": "2026-11-28T23:41:05+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -178,11 +178,15 @@
    "title": "The Swordmaster's Son",
    "url": "https://www.mangaupdates.com/series/y1efy8l/the-swordmaster-s-son",
    "type": "Manhwa",
-   "latest": 222,
+   "latest": 223,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i506263.jpg",
-   "changed_at": "2026-11-21T23:16:26+00:00",
+   "changed_at": "2026-11-28T23:41:05+00:00",
    "history": [
+    {
+     "chapter": 223,
+     "at": "2026-11-28T23:41:05+00:00"
+    },
     {
      "chapter": 222,
      "at": "2026-11-21T23:16:26+00:00"
@@ -270,11 +274,15 @@
    "title": "The Top Dungeon Farmer",
    "url": "https://www.mangaupdates.com/series/fdbhhx7/the-top-dungeon-farmer",
    "type": "Manhwa",
-   "latest": 154,
+   "latest": 155,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i540009.jpg",
-   "changed_at": "2026-11-28T01:27:18+00:00",
+   "changed_at": "2026-11-28T23:41:05+00:00",
    "history": [
+    {
+     "chapter": 155,
+     "at": "2026-11-28T23:41:05+00:00"
+    },
     {
      "chapter": 154,
      "at": "2026-11-28T01:27:18+00:00"
@@ -406,11 +414,15 @@
    "title": "My Blasted Reincarnated Life",
    "url": "https://www.mangaupdates.com/series/j7x0kkd/my-blasted-reincarnated-life",
    "type": "Manhwa",
-   "latest": 88,
+   "latest": 102,
    "completed": true,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i543304.jpg",
-   "changed_at": "2026-11-25T02:30:30+00:00",
+   "changed_at": "2026-11-28T23:41:05+00:00",
    "history": [
+    {
+     "chapter": 102,
+     "at": "2026-11-28T23:41:05+00:00"
+    },
     {
      "chapter": 88,
      "at": "2026-11-25T02:30:30+00:00"
@@ -1102,11 +1114,15 @@
    "title": "Blink Master of the Magic Academy",
    "url": "https://www.mangaupdates.com/series/4x1ds0v/blink-master-of-the-magic-academy",
    "type": "Manhwa",
-   "latest": 103,
+   "latest": 104,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505629.jpg",
-   "changed_at": "2026-11-22T14:35:39+00:00",
+   "changed_at": "2026-11-28T23:41:05+00:00",
    "history": [
+    {
+     "chapter": 104,
+     "at": "2026-11-28T23:41:05+00:00"
+    },
     {
      "chapter": 103,
      "at": "2026-11-22T14:35:39+00:00"
@@ -1795,7 +1811,7 @@
    "url": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die",
    "type": "Manhwa",
    "latest": 214,
-   "completed": true,
+   "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i531650.png",
    "changed_at": null,
    "history": []
