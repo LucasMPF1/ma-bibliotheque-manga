@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-28T23:41:05+00:00",
+ "checked_at": "2026-11-29T15:34:00+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -31,11 +31,15 @@
    "title": "Omniscient Reader",
    "url": "https://www.mangaupdates.com/series/n50wl4o/omniscient-reader",
    "type": "Manhwa",
-   "latest": 312,
+   "latest": 313,
    "completed": false,
-   "cover": "https://cdn.mangaupdates.com/image/thumb/i543709.jpg",
-   "changed_at": "2026-11-25T02:30:30+00:00",
+   "cover": "https://cdn.mangaupdates.com/image/thumb/i543859.jpg",
+   "changed_at": "2026-11-29T15:34:00+00:00",
    "history": [
+    {
+     "chapter": 313,
+     "at": "2026-11-29T15:34:00+00:00"
+    },
     {
      "chapter": 312,
      "at": "2026-11-25T02:30:30+00:00"
@@ -1021,11 +1025,15 @@
    "title": "I Killed the Main Player",
    "url": "https://www.mangaupdates.com/series/jbia152/i-killed-the-main-player",
    "type": "Manhwa",
-   "latest": 122,
+   "latest": 123,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i506594.jpg",
-   "changed_at": "2026-11-22T14:35:39+00:00",
+   "changed_at": "2026-11-29T15:34:00+00:00",
    "history": [
+    {
+     "chapter": 123,
+     "at": "2026-11-29T15:34:00+00:00"
+    },
     {
      "chapter": 122,
      "at": "2026-11-22T14:35:39+00:00"
@@ -1742,11 +1750,16 @@
    "title": "The Legendary Hero Is an Academy Honors Student",
    "url": "https://www.mangaupdates.com/series/v2e55kb/the-legendary-hero-is-an-academy-honors-student",
    "type": "Manhwa",
-   "latest": 113,
+   "latest": 115,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i503822.jpg",
-   "changed_at": null,
-   "history": []
+   "changed_at": "2026-11-29T15:34:00+00:00",
+   "history": [
+    {
+     "chapter": 115,
+     "at": "2026-11-29T15:34:00+00:00"
+    }
+   ]
   },
   "11569556847": {
    "title": "The Dragon Slayer's Regression on Another Level",
@@ -1830,11 +1843,15 @@
    "title": "Reincarnator's Stream",
    "url": "https://www.mangaupdates.com/series/4khyru3/reincarnator-s-stream",
    "type": "Manhwa",
-   "latest": 74,
+   "latest": 75,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i534452.jpg",
-   "changed_at": "2026-11-22T14:35:39+00:00",
+   "changed_at": "2026-11-29T15:34:00+00:00",
    "history": [
+    {
+     "chapter": 75,
+     "at": "2026-11-29T15:34:00+00:00"
+    },
     {
      "chapter": 74,
      "at": "2026-11-22T14:35:39+00:00"
@@ -2262,11 +2279,15 @@
    "title": "Hagane no Renkinjutsushi",
    "url": "https://www.mangaupdates.com/series/8q91xb4/hagane-no-renkinjutsushi",
    "type": "Manga",
-   "latest": 169,
+   "latest": 170,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i513279.jpg",
-   "changed_at": "2026-11-26T16:54:43+00:00",
+   "changed_at": "2026-11-29T15:34:00+00:00",
    "history": [
+    {
+     "chapter": 170,
+     "at": "2026-11-29T15:34:00+00:00"
+    },
     {
      "chapter": 169,
      "at": "2026-11-26T16:54:43+00:00"
