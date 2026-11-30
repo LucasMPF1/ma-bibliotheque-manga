@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29T15:34:00+00:00",
+ "checked_at": "2026-11-30T00:17:13+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -112,11 +112,15 @@
    "title": "After Ten Millennia in Hell",
    "url": "https://www.mangaupdates.com/series/biuiwcm/after-ten-millennia-in-hell",
    "type": "Manhwa",
-   "latest": 167,
+   "latest": 168,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i542335.jpg",
-   "changed_at": "2026-11-16T15:48:25+00:00",
+   "changed_at": "2026-11-30T00:17:13+00:00",
    "history": [
+    {
+     "chapter": 168,
+     "at": "2026-11-30T00:17:13+00:00"
+    },
     {
      "chapter": 167,
      "at": "2026-11-16T15:48:25+00:00"
@@ -350,11 +354,15 @@
    "title": "The Hero Returns",
    "url": "https://www.mangaupdates.com/series/lznnqm7/the-hero-returns",
    "type": "Manhwa",
-   "latest": 180,
+   "latest": 181,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i535858.jpg",
-   "changed_at": "2026-11-22T23:36:52+00:00",
+   "changed_at": "2026-11-30T00:17:13+00:00",
    "history": [
+    {
+     "chapter": 181,
+     "at": "2026-11-30T00:17:13+00:00"
+    },
     {
      "chapter": 180,
      "at": "2026-11-22T23:36:52+00:00"
@@ -678,11 +686,15 @@
    "title": "The Archmage Returns After 4000 Years",
    "url": "https://www.mangaupdates.com/series/7u8zgak/the-archmage-returns-after-4000-years",
    "type": "Manhwa",
-   "latest": 284,
+   "latest": 285,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505314.jpg",
-   "changed_at": "2026-11-24T03:57:40+00:00",
+   "changed_at": "2026-11-30T00:17:13+00:00",
    "history": [
+    {
+     "chapter": 285,
+     "at": "2026-11-30T00:17:13+00:00"
+    },
     {
      "chapter": 284,
      "at": "2026-11-24T03:57:40+00:00"
@@ -1765,11 +1777,15 @@
    "title": "The Dragon Slayer's Regression on Another Level",
    "url": "https://www.mangaupdates.com/series/5bc7r73/the-dragon-slayer-s-regression-on-another-level",
    "type": "Manhwa",
-   "latest": 112,
+   "latest": 113,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i509348.jpg",
-   "changed_at": "2026-11-22T23:36:52+00:00",
+   "changed_at": "2026-11-30T00:17:13+00:00",
    "history": [
+    {
+     "chapter": 113,
+     "at": "2026-11-30T00:17:13+00:00"
+    },
     {
      "chapter": 112,
      "at": "2026-11-22T23:36:52+00:00"
@@ -2417,11 +2433,15 @@
    "title": "Kagurabachi",
    "url": "https://www.mangaupdates.com/series/rrlks4b/kagurabachi",
    "type": "Manga",
-   "latest": 140,
+   "latest": 141,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i536550.jpg",
-   "changed_at": "2026-11-22T23:36:52+00:00",
+   "changed_at": "2026-11-30T00:17:13+00:00",
    "history": [
+    {
+     "chapter": 141,
+     "at": "2026-11-30T00:17:13+00:00"
+    },
     {
      "chapter": 140,
      "at": "2026-11-22T23:36:52+00:00"
@@ -2638,11 +2658,15 @@
    "title": "One Piece",
    "url": "https://www.mangaupdates.com/series/pb8uwds/one-piece",
    "type": "Manga",
-   "latest": 1199,
+   "latest": 1200,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i543411.jpg",
-   "changed_at": "2026-11-22T23:36:52+00:00",
+   "changed_at": "2026-11-30T00:17:13+00:00",
    "history": [
+    {
+     "chapter": 1200,
+     "at": "2026-11-30T00:17:13+00:00"
+    },
     {
      "chapter": 1199,
      "at": "2026-11-22T23:36:52+00:00"
@@ -2692,11 +2716,15 @@
    "title": "Radiant",
    "url": "https://www.mangaupdates.com/series/t3jl1to/radiant",
    "type": "French",
-   "latest": 152,
+   "latest": 153,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i538569.jpg",
-   "changed_at": "2026-11-21T14:39:56+00:00",
+   "changed_at": "2026-11-30T00:17:13+00:00",
    "history": [
+    {
+     "chapter": 153,
+     "at": "2026-11-30T00:17:13+00:00"
+    },
     {
      "chapter": 152,
      "at": "2026-11-21T14:39:56+00:00"
@@ -2867,11 +2895,16 @@
    "title": "Tales of Demons and Gods",
    "url": "https://www.mangaupdates.com/series/kfqq1qc/tales-of-demons-and-gods",
    "type": "Manhua",
-   "latest": 536,
+   "latest": 538,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i426141.jpg",
-   "changed_at": null,
-   "history": []
+   "changed_at": "2026-11-30T00:17:13+00:00",
+   "history": [
+    {
+     "chapter": 538,
+     "at": "2026-11-30T00:17:13+00:00"
+    }
+   ]
   },
   "26272522291": {
    "title": "Tokyo Ghoul",
