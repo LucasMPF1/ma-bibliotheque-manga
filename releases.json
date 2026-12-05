@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05T00:58:34+00:00",
+ "checked_at": "2026-12-05T15:38:37+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -1498,7 +1498,7 @@
    "title": "The Archmage's Restaurant",
    "url": "https://www.mangaupdates.com/series/31pnhwu/the-archmage-s-restaurant",
    "type": "Manhwa",
-   "latest": 163,
+   "latest": 153,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i539072.jpg",
    "changed_at": "2026-12-03T07:22:03+00:00",
@@ -1861,11 +1861,15 @@
    "title": "The Lazy Lord Masters the Sword",
    "url": "https://www.mangaupdates.com/series/jz0mbfy/the-lazy-lord-masters-the-sword",
    "type": "Manhwa",
-   "latest": 170,
+   "latest": 171,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i474834.jpg",
-   "changed_at": "2026-11-28T15:31:57+00:00",
+   "changed_at": "2026-12-05T15:38:37+00:00",
    "history": [
+    {
+     "chapter": 171,
+     "at": "2026-12-05T15:38:37+00:00"
+    },
     {
      "chapter": 170,
      "at": "2026-11-28T15:31:57+00:00"
