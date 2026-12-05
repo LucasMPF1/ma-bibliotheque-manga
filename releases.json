@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04T09:41:29+00:00",
+ "checked_at": "2026-12-05T00:58:34+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -63,11 +63,15 @@
    "title": "I'm the Max-Level Newbie",
    "url": "https://www.mangaupdates.com/series/upay4jv/i-m-the-max-level-newbie",
    "type": "Manhwa",
-   "latest": 287,
+   "latest": 288,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i503930.jpg",
-   "changed_at": "2026-11-28T15:31:57+00:00",
+   "changed_at": "2026-12-05T00:58:34+00:00",
    "history": [
+    {
+     "chapter": 288,
+     "at": "2026-12-05T00:58:34+00:00"
+    },
     {
      "chapter": 287,
      "at": "2026-11-28T15:31:57+00:00"
@@ -105,11 +109,15 @@
    "title": "The Frozen Player Returns",
    "url": "https://www.mangaupdates.com/series/6iabio1/the-frozen-player-returns",
    "type": "Manhwa",
-   "latest": 236,
+   "latest": 237,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505318.jpg",
-   "changed_at": "2026-11-28T01:27:18+00:00",
+   "changed_at": "2026-12-05T00:58:34+00:00",
    "history": [
+    {
+     "chapter": 237,
+     "at": "2026-12-05T00:58:34+00:00"
+    },
     {
      "chapter": 236,
      "at": "2026-11-28T01:27:18+00:00"
@@ -235,8 +243,7 @@
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i526762.jpg",
    "changed_at": null,
-   "history": [],
-   "vo_volumes": 1
+   "history": []
   },
   "10594239509": {
    "title": "The Constellations Are My Disciples",
@@ -298,11 +305,15 @@
    "title": "The Top Dungeon Farmer",
    "url": "https://www.mangaupdates.com/series/fdbhhx7/the-top-dungeon-farmer",
    "type": "Manhwa",
-   "latest": 155,
+   "latest": 156,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i540009.jpg",
-   "changed_at": "2026-11-28T23:41:05+00:00",
+   "changed_at": "2026-12-05T00:58:34+00:00",
    "history": [
+    {
+     "chapter": 156,
+     "at": "2026-12-05T00:58:34+00:00"
+    },
     {
      "chapter": 155,
      "at": "2026-11-28T23:41:05+00:00"
@@ -776,11 +787,15 @@
    "title": "Dungeon Odyssey",
    "url": "https://www.mangaupdates.com/series/uxp6aar/dungeon-odyssey",
    "type": "Manhwa",
-   "latest": 179,
+   "latest": 180,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i503396.jpg",
-   "changed_at": "2026-11-28T15:31:57+00:00",
+   "changed_at": "2026-12-05T00:58:34+00:00",
    "history": [
+    {
+     "chapter": 180,
+     "at": "2026-12-05T00:58:34+00:00"
+    },
     {
      "chapter": 179,
      "at": "2026-11-28T15:31:57+00:00"
@@ -1032,11 +1047,15 @@
    "title": "Log-In Murim",
    "url": "https://www.mangaupdates.com/series/zbcw2f8/log-in-murim",
    "type": "Manhwa",
-   "latest": 255,
+   "latest": 256,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i540976.jpg",
-   "changed_at": "2026-11-28T15:31:57+00:00",
+   "changed_at": "2026-12-05T00:58:34+00:00",
    "history": [
+    {
+     "chapter": 256,
+     "at": "2026-12-05T00:58:34+00:00"
+    },
     {
      "chapter": 255,
      "at": "2026-11-28T15:31:57+00:00"
@@ -2972,7 +2991,7 @@
    "cover": "https://cdn.mangaupdates.com/image/thumb/i522941.jpg",
    "changed_at": null,
    "history": [],
-   "vo_volumes": 18
+   "vo_volumes": 19
   },
   "78179717895": {
    "title": "The Village of the Dead",
