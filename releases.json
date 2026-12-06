@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05T15:38:37+00:00",
+ "checked_at": "2026-12-06T00:05:52+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -210,11 +210,15 @@
    "title": "The Swordmaster's Son",
    "url": "https://www.mangaupdates.com/series/y1efy8l/the-swordmaster-s-son",
    "type": "Manhwa",
-   "latest": 223,
+   "latest": 224,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i506263.jpg",
-   "changed_at": "2026-11-28T23:41:05+00:00",
+   "changed_at": "2026-12-06T00:05:52+00:00",
    "history": [
+    {
+     "chapter": 224,
+     "at": "2026-12-06T00:05:52+00:00"
+    },
     {
      "chapter": 223,
      "at": "2026-11-28T23:41:05+00:00"
@@ -457,11 +461,15 @@
    "title": "My Blasted Reincarnated Life",
    "url": "https://www.mangaupdates.com/series/j7x0kkd/my-blasted-reincarnated-life",
    "type": "Manhwa",
-   "latest": 102,
+   "latest": 103,
    "completed": true,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i543304.jpg",
-   "changed_at": "2026-11-28T23:41:05+00:00",
+   "changed_at": "2026-12-06T00:05:52+00:00",
    "history": [
+    {
+     "chapter": 103,
+     "at": "2026-12-06T00:05:52+00:00"
+    },
     {
      "chapter": 102,
      "at": "2026-11-28T23:41:05+00:00"
@@ -1217,11 +1225,15 @@
    "title": "Blink Master of the Magic Academy",
    "url": "https://www.mangaupdates.com/series/4x1ds0v/blink-master-of-the-magic-academy",
    "type": "Manhwa",
-   "latest": 104,
+   "latest": 105,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505629.jpg",
-   "changed_at": "2026-11-28T23:41:05+00:00",
+   "changed_at": "2026-12-06T00:05:52+00:00",
    "history": [
+    {
+     "chapter": 105,
+     "at": "2026-12-06T00:05:52+00:00"
+    },
     {
      "chapter": 104,
      "at": "2026-11-28T23:41:05+00:00"
