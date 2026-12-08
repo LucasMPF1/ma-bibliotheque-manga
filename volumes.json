@@ -6,7 +6,7 @@
     "Liste des chapitres de Naruto (1re partie)",
     "Liste des chapitres de Naruto (2e partie)"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -453,7 +453,7 @@
     "Liste des chapitres de One Piece (5e partie)",
     "Liste des chapitres de One Piece (6e partie)"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -1156,7 +1156,7 @@
    "pages": [
     "Jujutsu Kaisen"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -1339,7 +1339,7 @@
    "pages": [
     "Solo Leveling"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -1468,7 +1468,7 @@
    "pages": [
     "Tower of God"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -1563,7 +1563,7 @@
    "pages": [
     "Ajin"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -1678,7 +1678,7 @@
    "pages": [
     "Liste des chapitres de Assassination Classroom"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -1813,7 +1813,7 @@
    "pages": [
     "Bakemonogatari"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -1936,7 +1936,7 @@
    "pages": [
     "Bestiarius"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -1987,7 +1987,7 @@
    "pages": [
     "Liste des chapitres de Black Butler"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -2206,7 +2206,7 @@
    "pages": [
     "Liste des chapitres de Black Clover"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -2437,7 +2437,7 @@
    "pages": [
     "Liste des chapitres de Bleach"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -2890,7 +2890,7 @@
    "pages": [
     "Liste des chapitres de Blue Exorcist"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -3107,7 +3107,7 @@
    "pages": [
     "Classroom of the Elite"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -3144,7 +3144,7 @@
    "pages": [
     "Darwin's Game"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -3333,7 +3333,7 @@
    "pages": [
     "Dead Tube"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -3490,6 +3490,12 @@
      "date": "2026-07-02",
      "isbn": "978-2-413-09240-7",
      "title": null
+    },
+    {
+     "n": 27,
+     "date": "2027-01-07",
+     "isbn": "978-2-413-09244-5",
+     "title": null
     }
    ]
   },
@@ -3498,7 +3504,7 @@
    "pages": [
     "Liste des chapitres de Death Note"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -3585,7 +3591,7 @@
    "pages": [
     "Demon Slayer"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -3732,7 +3738,7 @@
    "pages": [
     "Dofus (manfra)"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -3925,7 +3931,7 @@
    "pages": [
     "Doubt"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -3958,7 +3964,7 @@
    "pages": [
     "Liste des chapitres de Dragon Ball"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -4219,7 +4225,7 @@
    "pages": [
     "Liste des chapitres de Dragon Ball Super"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -4372,7 +4378,7 @@
    "pages": [
     "Liste des chapitres de Dr. Stone"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -4545,7 +4551,7 @@
     "Liste des chapitres de Fairy Tail (1re partie)",
     "Liste des chapitres de Fairy Tail (2e partie)"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -4932,7 +4938,7 @@
    "pages": [
     "Fairy Tail: 100 Years Quest"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -5085,7 +5091,7 @@
    "pages": [
     "Fire Punch"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -5142,7 +5148,7 @@
    "pages": [
     "Liste des chapitres de Food Wars!"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -5367,7 +5373,7 @@
    "pages": [
     "Four Knights of the Apocalypse"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -5514,7 +5520,7 @@
    "pages": [
     "Liste des chapitres de Fullmetal Alchemist"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -5685,7 +5691,7 @@
    "pages": [
     "Goblin Slayer"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -5740,7 +5746,7 @@
    "pages": [
     "Hell's Paradise"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -5827,7 +5833,7 @@
    "pages": [
     "Liste des chapitres de Hunter × Hunter"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -6086,7 +6092,7 @@
    "pages": [
     "Jagaaan"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -6183,7 +6189,7 @@
    "pages": [
     "Kagurabachi"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -6266,7 +6272,7 @@
    "pages": [
     "Liste des chapitres de Kuroko's Basket"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -6463,7 +6469,7 @@
    "pages": [
     "L'Atelier des sorciers"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -6568,7 +6574,7 @@
    "pages": [
     "Liste des chapitres de L'Attaque des Titans"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -6789,7 +6795,7 @@
    "pages": [
     "Les Carnets de l'Apothicaire"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -6862,7 +6868,7 @@
    "pages": [
     "Mashle"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -6979,7 +6985,7 @@
    "pages": [
     "Mission: Yozakura Family"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -7166,7 +7172,7 @@
    "pages": [
     "Liste des chapitres de My Hero Academia"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -7439,7 +7445,7 @@
    "pages": [
     "Liste des chapitres de One Punch Man"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -7668,7 +7674,7 @@
    "pages": [
     "Radiant (bande dessinée)"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -7805,7 +7811,7 @@
    "pages": [
     "Record of Grancrest War"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -7874,7 +7880,7 @@
    "pages": [
     "Samurai 8 : La Légende d'Hachimaru"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -7917,7 +7923,7 @@
    "pages": [
     "Liste des chapitres de Seven Deadly Sins"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -8192,7 +8198,7 @@
    "pages": [
     "The Eminence in Shadow"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -8239,7 +8245,7 @@
    "pages": [
     "Liste des chapitres de The Promised Neverland"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -8380,7 +8386,7 @@
    "pages": [
     "Tomié"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -8407,7 +8413,7 @@
    "pages": [
     "Undead Unluck"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -8578,7 +8584,7 @@
    "pages": [
     "Valkyrie Apocalypse"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -8761,7 +8767,7 @@
    "pages": [
     "Liste des chapitres de Tokyo Ghoul"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -9086,7 +9092,7 @@
    "pages": [
     "Wistoria: Wand and Sword"
    ],
-   "checked_at": "2026-12-07T15:59:52+00:00",
+   "checked_at": "2026-12-08T15:47:45+00:00",
    "volumes": [
     {
      "n": 1,
@@ -9475,5 +9481,5 @@
    "none_until": "2026-12-16T22:19:21+00:00"
   }
  },
- "checked_at": "2026-12-07T15:59:52+00:00"
+ "checked_at": "2026-12-08T15:47:45+00:00"
 }
