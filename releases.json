@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12T22:11:29+00:00",
+ "checked_at": "2026-12-13T21:37:43+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -515,11 +515,15 @@
    "title": "My Blasted Reincarnated Life",
    "url": "https://www.mangaupdates.com/series/j7x0kkd/my-blasted-reincarnated-life",
    "type": "Manhwa",
-   "latest": 103,
+   "latest": 104,
    "completed": true,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i543304.jpg",
-   "changed_at": "2026-12-06T00:05:52+00:00",
+   "changed_at": "2026-12-13T21:37:43+00:00",
    "history": [
+    {
+     "chapter": 104,
+     "at": "2026-12-13T21:37:43+00:00"
+    },
     {
      "chapter": 103,
      "at": "2026-12-06T00:05:52+00:00"
@@ -1234,11 +1238,15 @@
    "title": "I Killed the Main Player",
    "url": "https://www.mangaupdates.com/series/jbia152/i-killed-the-main-player",
    "type": "Manhwa",
-   "latest": 124,
+   "latest": 125,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i506594.jpg",
-   "changed_at": "2026-12-06T15:39:59+00:00",
+   "changed_at": "2026-12-13T21:37:43+00:00",
    "history": [
+    {
+     "chapter": 125,
+     "at": "2026-12-13T21:37:43+00:00"
+    },
     {
      "chapter": 124,
      "at": "2026-12-06T15:39:59+00:00"
@@ -1347,11 +1355,15 @@
    "title": "Blink Master of the Magic Academy",
    "url": "https://www.mangaupdates.com/series/4x1ds0v/blink-master-of-the-magic-academy",
    "type": "Manhwa",
-   "latest": 105,
+   "latest": 106,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505629.jpg",
-   "changed_at": "2026-12-06T00:05:52+00:00",
+   "changed_at": "2026-12-13T21:37:43+00:00",
    "history": [
+    {
+     "chapter": 106,
+     "at": "2026-12-13T21:37:43+00:00"
+    },
     {
      "chapter": 105,
      "at": "2026-12-06T00:05:52+00:00"
@@ -2076,11 +2088,15 @@
    "title": "The Legendary Hero Is an Academy Honors Student",
    "url": "https://www.mangaupdates.com/series/v2e55kb/the-legendary-hero-is-an-academy-honors-student",
    "type": "Manhwa",
-   "latest": 116,
+   "latest": 117,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i503822.jpg",
-   "changed_at": "2026-12-06T15:39:59+00:00",
+   "changed_at": "2026-12-13T21:37:43+00:00",
    "history": [
+    {
+     "chapter": 117,
+     "at": "2026-12-13T21:37:43+00:00"
+    },
     {
      "chapter": 116,
      "at": "2026-12-06T15:39:59+00:00"
@@ -2189,11 +2205,15 @@
    "title": "Reincarnator's Stream",
    "url": "https://www.mangaupdates.com/series/4khyru3/reincarnator-s-stream",
    "type": "Manhwa",
-   "latest": 76,
+   "latest": 77,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i534452.jpg",
-   "changed_at": "2026-12-06T15:39:59+00:00",
+   "changed_at": "2026-12-13T21:37:43+00:00",
    "history": [
+    {
+     "chapter": 77,
+     "at": "2026-12-13T21:37:43+00:00"
+    },
     {
      "chapter": 76,
      "at": "2026-12-06T15:39:59+00:00"
@@ -2642,11 +2662,15 @@
    "title": "Hagane no Renkinjutsushi",
    "url": "https://www.mangaupdates.com/series/8q91xb4/hagane-no-renkinjutsushi",
    "type": "Manga",
-   "latest": 173,
+   "latest": 174,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i513279.jpg",
-   "changed_at": "2026-12-10T22:44:30+00:00",
+   "changed_at": "2026-12-13T21:37:43+00:00",
    "history": [
+    {
+     "chapter": 174,
+     "at": "2026-12-13T21:37:43+00:00"
+    },
     {
      "chapter": 173,
      "at": "2026-12-10T22:44:30+00:00"
@@ -2684,10 +2708,10 @@
    "type": "Manga",
    "latest": 16,
    "completed": false,
-   "cover": "https://cdn.mangaupdates.com/image/thumb/i540429.jpg",
+   "cover": "https://cdn.mangaupdates.com/image/thumb/i545204.jpg",
    "changed_at": null,
    "history": [],
-   "vo_volumes": 17
+   "vo_volumes": 18
   },
   "27418475697": {
    "title": "Granblue Fantasy",
