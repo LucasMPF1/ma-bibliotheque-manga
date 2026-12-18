@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T12:46:07+00:00",
+ "checked_at": "2026-12-18T21:59:10+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -133,11 +133,15 @@
    "title": "The Frozen Player Returns",
    "url": "https://www.mangaupdates.com/series/6iabio1/the-frozen-player-returns",
    "type": "Manhwa",
-   "latest": 238,
+   "latest": 239,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505318.jpg",
-   "changed_at": "2026-12-11T23:32:03+00:00",
+   "changed_at": "2026-12-18T21:59:10+00:00",
    "history": [
+    {
+     "chapter": 239,
+     "at": "2026-12-18T21:59:10+00:00"
+    },
     {
      "chapter": 238,
      "at": "2026-12-11T23:32:03+00:00"
