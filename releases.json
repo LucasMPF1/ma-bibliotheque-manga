@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T21:59:10+00:00",
+ "checked_at": "2026-12-19T12:08:10+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -370,11 +370,15 @@
    "title": "The Top Dungeon Farmer",
    "url": "https://www.mangaupdates.com/series/fdbhhx7/the-top-dungeon-farmer",
    "type": "Manhwa",
-   "latest": 157,
+   "latest": 158,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i540009.jpg",
-   "changed_at": "2026-12-11T23:32:03+00:00",
+   "changed_at": "2026-12-19T12:08:10+00:00",
    "history": [
+    {
+     "chapter": 158,
+     "at": "2026-12-19T12:08:10+00:00"
+    },
     {
      "chapter": 157,
      "at": "2026-12-11T23:32:03+00:00"
@@ -1044,11 +1048,15 @@
    "title": "Reborn as the Enemy Prince",
    "url": "https://www.mangaupdates.com/series/m3eyfwm/reborn-as-the-enemy-prince",
    "type": "Manhwa",
-   "latest": 131,
+   "latest": 132,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i498176.jpg",
-   "changed_at": "2026-12-16T02:20:14+00:00",
+   "changed_at": "2026-12-19T12:08:10+00:00",
    "history": [
+    {
+     "chapter": 132,
+     "at": "2026-12-19T12:08:10+00:00"
+    },
     {
      "chapter": 131,
      "at": "2026-12-16T02:20:14+00:00"
@@ -1201,11 +1209,15 @@
    "title": "Hardcore Leveling Warrior",
    "url": "https://www.mangaupdates.com/series/n4mlav8/hardcore-leveling-warrior",
    "type": "Manhwa",
-   "latest": 492,
+   "latest": 493,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i428951.jpg",
-   "changed_at": "2026-12-11T23:32:03+00:00",
+   "changed_at": "2026-12-19T12:08:10+00:00",
    "history": [
+    {
+     "chapter": 493,
+     "at": "2026-12-19T12:08:10+00:00"
+    },
     {
      "chapter": 492,
      "at": "2026-12-11T23:32:03+00:00"
@@ -2066,11 +2078,15 @@
    "title": "Bad Born Blood",
    "url": "https://www.mangaupdates.com/series/uqa6tlj/bad-born-blood",
    "type": "Manhwa",
-   "latest": 104,
+   "latest": 111,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i502497.jpg",
-   "changed_at": "2026-12-17T13:05:50+00:00",
+   "changed_at": "2026-12-19T12:08:10+00:00",
    "history": [
+    {
+     "chapter": 111,
+     "at": "2026-12-19T12:08:10+00:00"
+    },
     {
      "chapter": 104,
      "at": "2026-12-17T13:05:50+00:00"
@@ -2181,11 +2197,15 @@
    "title": "The Lazy Lord Masters the Sword",
    "url": "https://www.mangaupdates.com/series/jz0mbfy/the-lazy-lord-masters-the-sword",
    "type": "Manhwa",
-   "latest": 172,
+   "latest": 173,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i474834.jpg",
-   "changed_at": "2026-12-12T22:11:29+00:00",
+   "changed_at": "2026-12-19T12:08:10+00:00",
    "history": [
+    {
+     "chapter": 173,
+     "at": "2026-12-19T12:08:10+00:00"
+    },
     {
      "chapter": 172,
      "at": "2026-12-12T22:11:29+00:00"
@@ -2661,11 +2681,16 @@
    "title": "Dead Tube",
    "url": "https://www.mangaupdates.com/series/z0i82u3/dead-tube",
    "type": "Manga",
-   "latest": 120,
+   "latest": 121,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i538921.jpg",
-   "changed_at": null,
-   "history": [],
+   "changed_at": "2026-12-19T12:08:10+00:00",
+   "history": [
+    {
+     "chapter": 121,
+     "at": "2026-12-19T12:08:10+00:00"
+    }
+   ],
    "vo_volumes": 29
   },
   "3479935384": {
