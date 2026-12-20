@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-20T12:17:14+00:00",
+ "checked_at": "2026-12-20T21:37:14+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -168,11 +168,15 @@
    "title": "After Ten Millennia in Hell",
    "url": "https://www.mangaupdates.com/series/biuiwcm/after-ten-millennia-in-hell",
    "type": "Manhwa",
-   "latest": 170,
+   "latest": 171,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i542335.jpg",
-   "changed_at": "2026-12-15T01:44:40+00:00",
+   "changed_at": "2026-12-20T21:37:14+00:00",
    "history": [
+    {
+     "chapter": 171,
+     "at": "2026-12-20T21:37:14+00:00"
+    },
     {
      "chapter": 170,
      "at": "2026-12-15T01:44:40+00:00"
@@ -353,11 +357,16 @@
    "title": "Level Up With the Gods",
    "url": "https://www.mangaupdates.com/series/his7tyi/level-up-with-the-gods",
    "type": "Manhwa",
-   "latest": 169,
+   "latest": 171,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i541700.jpg",
-   "changed_at": null,
-   "history": [],
+   "changed_at": "2026-12-20T21:37:14+00:00",
+   "history": [
+    {
+     "chapter": 171,
+     "at": "2026-12-20T21:37:14+00:00"
+    }
+   ],
    "vo_volumes": 5
   },
   "59508337221": {
@@ -3023,11 +3032,15 @@
    "title": "Kagurabachi",
    "url": "https://www.mangaupdates.com/series/rrlks4b/kagurabachi",
    "type": "Manga",
-   "latest": 142,
+   "latest": 143,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i536550.jpg",
-   "changed_at": "2026-12-07T00:14:10+00:00",
+   "changed_at": "2026-12-20T21:37:14+00:00",
    "history": [
+    {
+     "chapter": 143,
+     "at": "2026-12-20T21:37:14+00:00"
+    },
     {
      "chapter": 142,
      "at": "2026-12-07T00:14:10+00:00"
@@ -3252,11 +3265,15 @@
    "title": "One Piece",
    "url": "https://www.mangaupdates.com/series/pb8uwds/one-piece",
    "type": "Manga",
-   "latest": 1201,
+   "latest": 1202,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i543411.jpg",
-   "changed_at": "2026-12-07T00:14:10+00:00",
+   "changed_at": "2026-12-20T21:37:14+00:00",
    "history": [
+    {
+     "chapter": 1202,
+     "at": "2026-12-20T21:37:14+00:00"
+    },
     {
      "chapter": 1201,
      "at": "2026-12-07T00:14:10+00:00"
@@ -3396,11 +3413,15 @@
    "title": "Spy x Family",
    "url": "https://www.mangaupdates.com/series/v5is1fi/spy-x-family",
    "type": "Manga",
-   "latest": 145,
+   "latest": 146,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i542485.jpg",
-   "changed_at": "2026-12-07T00:14:10+00:00",
+   "changed_at": "2026-12-20T21:37:14+00:00",
    "history": [
+    {
+     "chapter": 146,
+     "at": "2026-12-20T21:37:14+00:00"
+    },
     {
      "chapter": 145,
      "at": "2026-12-07T00:14:10+00:00"
