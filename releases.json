@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-20T21:37:14+00:00",
+ "checked_at": "2026-12-21T15:22:35+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -488,11 +488,15 @@
    "title": "The Hero Returns",
    "url": "https://www.mangaupdates.com/series/lznnqm7/the-hero-returns",
    "type": "Manhwa",
-   "latest": 183,
+   "latest": 184,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i535858.jpg",
-   "changed_at": "2026-12-15T01:44:40+00:00",
+   "changed_at": "2026-12-21T15:22:35+00:00",
    "history": [
+    {
+     "chapter": 184,
+     "at": "2026-12-21T15:22:35+00:00"
+    },
     {
      "chapter": 183,
      "at": "2026-12-15T01:44:40+00:00"
@@ -1324,7 +1328,7 @@
    "url": "https://www.mangaupdates.com/series/2a9rjmf/the-devil-never-cries",
    "type": "Manhua",
    "latest": 151,
-   "completed": false,
+   "completed": true,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i496007.jpg",
    "changed_at": null,
    "history": []
@@ -2298,11 +2302,15 @@
    "title": "The Dragon Slayer's Regression on Another Level",
    "url": "https://www.mangaupdates.com/series/5bc7r73/the-dragon-slayer-s-regression-on-another-level",
    "type": "Manhwa",
-   "latest": 115,
+   "latest": 116,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i509348.jpg",
-   "changed_at": "2026-12-15T01:44:40+00:00",
+   "changed_at": "2026-12-21T15:22:35+00:00",
    "history": [
+    {
+     "chapter": 116,
+     "at": "2026-12-21T15:22:35+00:00"
+    },
     {
      "chapter": 115,
      "at": "2026-12-15T01:44:40+00:00"
@@ -3034,7 +3042,7 @@
    "type": "Manga",
    "latest": 143,
    "completed": false,
-   "cover": "https://cdn.mangaupdates.com/image/thumb/i536550.jpg",
+   "cover": "https://cdn.mangaupdates.com/image/thumb/i545802.jpg",
    "changed_at": "2026-12-20T21:37:14+00:00",
    "history": [
     {
@@ -3054,7 +3062,7 @@
      "at": "2026-11-22T23:36:52+00:00"
     }
    ],
-   "vo_volumes": 12
+   "vo_volumes": 13
   },
   "15541244086": {
    "title": "Niji Shinden",
