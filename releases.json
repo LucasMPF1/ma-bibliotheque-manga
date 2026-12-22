@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T00:36:32+00:00",
+ "checked_at": "2026-12-22T14:01:23+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -2090,11 +2090,15 @@
    "title": "The Regressed Mercenary Has a Plan",
    "url": "https://www.mangaupdates.com/series/ya9vyfk/the-regressed-mercenary-has-a-plan",
    "type": "Manhwa",
-   "latest": 118,
+   "latest": 119,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i544864.jpg",
-   "changed_at": "2026-12-15T01:44:40+00:00",
+   "changed_at": "2026-12-22T14:01:23+00:00",
    "history": [
+    {
+     "chapter": 119,
+     "at": "2026-12-22T14:01:23+00:00"
+    },
     {
      "chapter": 118,
      "at": "2026-12-15T01:44:40+00:00"
@@ -2405,7 +2409,7 @@
    "url": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die",
    "type": "Manhwa",
    "latest": 214,
-   "completed": false,
+   "completed": true,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i531650.png",
    "changed_at": null,
    "history": []
@@ -2622,7 +2626,7 @@
    "type": "Manga",
    "latest": 180,
    "completed": true,
-   "cover": "https://cdn.mangaupdates.com/image/thumb/i312892.png",
+   "cover": "https://cdn.mangaupdates.com/image/thumb/i545858.jpg",
    "changed_at": null,
    "history": [],
    "vo_volumes": 21
@@ -2666,7 +2670,7 @@
    "type": "Manga",
    "latest": 392,
    "completed": true,
-   "cover": "https://cdn.mangaupdates.com/image/thumb/i534037.jpg",
+   "cover": "https://cdn.mangaupdates.com/image/thumb/i545888.jpg",
    "changed_at": null,
    "history": [],
    "vo_volumes": 38
@@ -2677,7 +2681,7 @@
    "type": "Manga",
    "latest": 250,
    "completed": true,
-   "cover": "https://cdn.mangaupdates.com/image/thumb/i506265.jpg",
+   "cover": "https://cdn.mangaupdates.com/image/thumb/i545889.jpg",
    "changed_at": null,
    "history": [],
    "vo_volumes": 74
@@ -2764,7 +2768,7 @@
    "type": "Manga",
    "latest": 108,
    "completed": true,
-   "cover": "https://cdn.mangaupdates.com/image/thumb/i295749.jpg",
+   "cover": "https://cdn.mangaupdates.com/image/thumb/i545958.jpg",
    "changed_at": null,
    "history": [],
    "vo_volumes": 12
@@ -3258,7 +3262,7 @@
    "type": "Manga",
    "latest": 430,
    "completed": true,
-   "cover": "https://cdn.mangaupdates.com/image/thumb/i505247.jpg",
+   "cover": "https://cdn.mangaupdates.com/image/thumb/i545896.jpg",
    "changed_at": null,
    "history": [],
    "vo_volumes": 42
