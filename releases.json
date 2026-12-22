@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T14:01:23+00:00",
+ "checked_at": "2026-12-22T23:07:19+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -952,11 +952,15 @@
    "title": "The Reborn Young Lord Is an Assassin",
    "url": "https://www.mangaupdates.com/series/2phrgxp/the-reborn-young-lord-is-an-assassin",
    "type": "Manhwa",
-   "latest": 157,
+   "latest": 158,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505378.jpg",
-   "changed_at": "2026-12-15T01:44:40+00:00",
+   "changed_at": "2026-12-22T23:07:19+00:00",
    "history": [
+    {
+     "chapter": 158,
+     "at": "2026-12-22T23:07:19+00:00"
+    },
     {
      "chapter": 157,
      "at": "2026-12-15T01:44:40+00:00"
@@ -1613,11 +1617,15 @@
    "title": "Reincarnation of the Hero Party's Grand Mage",
    "url": "https://www.mangaupdates.com/series/tuvbov2/reincarnation-of-the-hero-party-s-grand-mage",
    "type": "Manhwa",
-   "latest": 167,
+   "latest": 168,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i494100.jpg",
-   "changed_at": "2026-12-16T17:14:44+00:00",
+   "changed_at": "2026-12-22T23:07:19+00:00",
    "history": [
+    {
+     "chapter": 168,
+     "at": "2026-12-22T23:07:19+00:00"
+    },
     {
      "chapter": 167,
      "at": "2026-12-16T17:14:44+00:00"
@@ -1686,11 +1694,15 @@
    "title": "Descended from Divinity",
    "url": "https://www.mangaupdates.com/series/gjguta9/descended-from-divinity",
    "type": "Manhwa",
-   "latest": 219,
+   "latest": 220,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505371.jpg",
-   "changed_at": "2026-12-16T17:14:44+00:00",
+   "changed_at": "2026-12-22T23:07:19+00:00",
    "history": [
+    {
+     "chapter": 220,
+     "at": "2026-12-22T23:07:19+00:00"
+    },
     {
      "chapter": 219,
      "at": "2026-12-16T17:14:44+00:00"
@@ -1826,11 +1838,15 @@
    "title": "The Archmage's Restaurant",
    "url": "https://www.mangaupdates.com/series/31pnhwu/the-archmage-s-restaurant",
    "type": "Manhwa",
-   "latest": 165,
+   "latest": 166,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i539072.jpg",
-   "changed_at": "2026-12-16T02:20:14+00:00",
+   "changed_at": "2026-12-22T23:07:19+00:00",
    "history": [
+    {
+     "chapter": 166,
+     "at": "2026-12-22T23:07:19+00:00"
+    },
     {
      "chapter": 165,
      "at": "2026-12-16T02:20:14+00:00"
@@ -1971,11 +1987,15 @@
    "title": "The Lord of Coins",
    "url": "https://www.mangaupdates.com/series/kyx126d/the-lord-of-coins",
    "type": "Manhwa",
-   "latest": 230,
+   "latest": 231,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i402908.jpg",
-   "changed_at": "2026-12-08T18:27:19+00:00",
+   "changed_at": "2026-12-22T23:07:19+00:00",
    "history": [
+    {
+     "chapter": 231,
+     "at": "2026-12-22T23:07:19+00:00"
+    },
     {
      "chapter": 230,
      "at": "2026-12-08T18:27:19+00:00"
@@ -2409,7 +2429,7 @@
    "url": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die",
    "type": "Manhwa",
    "latest": 214,
-   "completed": true,
+   "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i531650.png",
    "changed_at": null,
    "history": []
