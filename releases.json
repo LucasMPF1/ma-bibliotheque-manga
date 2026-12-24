@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T13:54:05+00:00",
+ "checked_at": "2026-12-24T22:55:37+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -1502,11 +1502,15 @@
    "title": "Lout of Count's Family",
    "url": "https://www.mangaupdates.com/series/d28ax3q/lout-of-count-s-family",
    "type": "Manhwa",
-   "latest": 199,
+   "latest": 200,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i525547.jpg",
-   "changed_at": "2026-12-17T22:05:49+00:00",
+   "changed_at": "2026-12-24T22:55:37+00:00",
    "history": [
+    {
+     "chapter": 200,
+     "at": "2026-12-24T22:55:37+00:00"
+    },
     {
      "chapter": 199,
      "at": "2026-12-17T22:05:49+00:00"
@@ -2582,7 +2586,7 @@
    "title": "The Patron of Villains",
    "url": "https://www.mangaupdates.com/series/s1mg88x/the-patron-of-villains",
    "type": "Manhwa",
-   "latest": 66,
+   "latest": 65,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i531118.jpg",
    "changed_at": "2026-12-18T12:46:07+00:00",
