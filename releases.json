@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T22:55:37+00:00",
+ "checked_at": "2026-12-25T13:47:53+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -631,11 +631,15 @@
    "title": "The Reincarnated Assassin Is a Swordmaster",
    "url": "https://www.mangaupdates.com/series/ro0x0up/the-reincarnated-assassin-is-a-swordmaster",
    "type": "Manhwa",
-   "latest": 104,
+   "latest": 105,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i486266.jpg",
-   "changed_at": "2026-12-11T23:32:03+00:00",
+   "changed_at": "2026-12-25T13:47:53+00:00",
    "history": [
+    {
+     "chapter": 105,
+     "at": "2026-12-25T13:47:53+00:00"
+    },
     {
      "chapter": 104,
      "at": "2026-12-11T23:32:03+00:00"
@@ -2586,11 +2590,15 @@
    "title": "The Patron of Villains",
    "url": "https://www.mangaupdates.com/series/s1mg88x/the-patron-of-villains",
    "type": "Manhwa",
-   "latest": 65,
+   "latest": 67,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i531118.jpg",
-   "changed_at": "2026-12-18T12:46:07+00:00",
+   "changed_at": "2026-12-25T13:47:53+00:00",
    "history": [
+    {
+     "chapter": 67,
+     "at": "2026-12-25T13:47:53+00:00"
+    },
     {
      "chapter": 66,
      "at": "2026-12-18T12:46:07+00:00"
@@ -3549,11 +3557,15 @@
    "title": "SSS-Class Revival Hunter",
    "url": "https://www.mangaupdates.com/series/7v63sfr/sss-class-revival-hunter",
    "type": "Manhwa",
-   "latest": 163,
+   "latest": 164,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i469710.jpg",
-   "changed_at": "2026-12-17T22:05:49+00:00",
+   "changed_at": "2026-12-25T13:47:53+00:00",
    "history": [
+    {
+     "chapter": 164,
+     "at": "2026-12-25T13:47:53+00:00"
+    },
     {
      "chapter": 163,
      "at": "2026-12-17T22:05:49+00:00"
@@ -3823,7 +3835,7 @@
    "title": "Surviving the Game as a Barbarian",
    "url": "https://www.mangaupdates.com/series/ly5au35/surviving-the-game-as-a-barbarian",
    "type": "Manhwa",
-   "latest": 174,
+   "latest": 173,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505374.jpg",
    "changed_at": "2026-12-17T13:05:50+00:00",
