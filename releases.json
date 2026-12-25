@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T13:47:53+00:00",
+ "checked_at": "2026-12-25T22:55:45+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -145,11 +145,15 @@
    "title": "The Frozen Player Returns",
    "url": "https://www.mangaupdates.com/series/6iabio1/the-frozen-player-returns",
    "type": "Manhwa",
-   "latest": 239,
+   "latest": 240,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505318.jpg",
-   "changed_at": "2026-12-18T21:59:10+00:00",
+   "changed_at": "2026-12-25T22:55:45+00:00",
    "history": [
+    {
+     "chapter": 240,
+     "at": "2026-12-25T22:55:45+00:00"
+    },
     {
      "chapter": 239,
      "at": "2026-12-18T21:59:10+00:00"
@@ -1125,11 +1129,15 @@
    "title": "Reborn as the Enemy Prince",
    "url": "https://www.mangaupdates.com/series/m3eyfwm/reborn-as-the-enemy-prince",
    "type": "Manhwa",
-   "latest": 132,
+   "latest": 133,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i498176.jpg",
-   "changed_at": "2026-12-19T12:08:10+00:00",
+   "changed_at": "2026-12-25T22:55:45+00:00",
    "history": [
+    {
+     "chapter": 133,
+     "at": "2026-12-25T22:55:45+00:00"
+    },
     {
      "chapter": 132,
      "at": "2026-12-19T12:08:10+00:00"
@@ -1327,11 +1335,15 @@
    "title": "Log-In Murim",
    "url": "https://www.mangaupdates.com/series/zbcw2f8/log-in-murim",
    "type": "Manhwa",
-   "latest": 257,
+   "latest": 258,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i540976.jpg",
-   "changed_at": "2026-12-11T23:32:03+00:00",
+   "changed_at": "2026-12-25T22:55:45+00:00",
    "history": [
+    {
+     "chapter": 258,
+     "at": "2026-12-25T22:55:45+00:00"
+    },
     {
      "chapter": 257,
      "at": "2026-12-11T23:32:03+00:00"
@@ -2485,7 +2497,7 @@
    "url": "https://www.mangaupdates.com/series/1vhzf5i/villains-are-destined-to-die",
    "type": "Manhwa",
    "latest": 214,
-   "completed": false,
+   "completed": true,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i531650.png",
    "changed_at": null,
    "history": []
