@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T22:55:45+00:00",
+ "checked_at": "2026-12-26T13:03:45+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -3847,11 +3847,15 @@
    "title": "Surviving the Game as a Barbarian",
    "url": "https://www.mangaupdates.com/series/ly5au35/surviving-the-game-as-a-barbarian",
    "type": "Manhwa",
-   "latest": 173,
+   "latest": 175,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505374.jpg",
-   "changed_at": "2026-12-17T13:05:50+00:00",
+   "changed_at": "2026-12-26T13:03:45+00:00",
    "history": [
+    {
+     "chapter": 175,
+     "at": "2026-12-26T13:03:45+00:00"
+    },
     {
      "chapter": 174,
      "at": "2026-12-17T13:05:50+00:00"
@@ -3889,7 +3893,7 @@
    "title": "Reincarnator (ALLA)",
    "url": "https://www.mangaupdates.com/series/pi50tev/reincarnator-alla",
    "type": "Manhwa",
-   "latest": 164,
+   "latest": 149,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i504254.jpg",
    "changed_at": "2026-12-15T01:44:40+00:00",
