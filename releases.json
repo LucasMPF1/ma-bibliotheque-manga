@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T13:17:41+00:00",
+ "checked_at": "2026-12-27T22:16:15+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -3640,11 +3640,16 @@
    "title": "Kage no Jitsuryokusha ni Naritakute",
    "url": "https://www.mangaupdates.com/series/ug5qy4o/kage-no-jitsuryokusha-ni-naritakute",
    "type": "Manga",
-   "latest": 85,
+   "latest": 86,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i522941.jpg",
-   "changed_at": null,
-   "history": [],
+   "changed_at": "2026-12-27T22:16:15+00:00",
+   "history": [
+    {
+     "chapter": 86,
+     "at": "2026-12-27T22:16:15+00:00"
+    }
+   ],
    "vo_volumes": 19
   },
   "78179717895": {
