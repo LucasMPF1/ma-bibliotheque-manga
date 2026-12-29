@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T15:00:57+00:00",
+ "checked_at": "2026-12-29T23:39:04+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -393,11 +393,15 @@
    "title": "Level Up With the Gods",
    "url": "https://www.mangaupdates.com/series/his7tyi/level-up-with-the-gods",
    "type": "Manhwa",
-   "latest": 171,
+   "latest": 172,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i541700.jpg",
-   "changed_at": "2026-12-20T21:37:14+00:00",
+   "changed_at": "2026-12-29T23:39:04+00:00",
    "history": [
+    {
+     "chapter": 172,
+     "at": "2026-12-29T23:39:04+00:00"
+    },
     {
      "chapter": 171,
      "at": "2026-12-20T21:37:14+00:00"
@@ -2127,11 +2131,15 @@
    "title": "The Lord of Coins",
    "url": "https://www.mangaupdates.com/series/kyx126d/the-lord-of-coins",
    "type": "Manhwa",
-   "latest": 231,
+   "latest": 232,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i402908.jpg",
-   "changed_at": "2026-12-22T23:07:19+00:00",
+   "changed_at": "2026-12-29T23:39:04+00:00",
    "history": [
+    {
+     "chapter": 232,
+     "at": "2026-12-29T23:39:04+00:00"
+    },
     {
      "chapter": 231,
      "at": "2026-12-22T23:07:19+00:00"
@@ -2178,7 +2186,7 @@
    "title": "Time-Limited Genius Dark Knight",
    "url": "https://www.mangaupdates.com/series/zeu3fx5/time-limited-genius-dark-knight",
    "type": "Manhwa",
-   "latest": 178,
+   "latest": 79,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i486136.jpg",
    "changed_at": "2026-12-18T12:46:07+00:00",
