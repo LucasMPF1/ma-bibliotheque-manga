@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T14:57:57+00:00",
+ "checked_at": "2027-01-01T23:38:09+00:00",
  "series": {
   "15180124327": {
    "title": "Solo Leveling",
@@ -153,11 +153,15 @@
    "title": "The Frozen Player Returns",
    "url": "https://www.mangaupdates.com/series/6iabio1/the-frozen-player-returns",
    "type": "Manhwa",
-   "latest": 240,
+   "latest": 241,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i505318.jpg",
-   "changed_at": "2026-12-25T22:55:45+00:00",
+   "changed_at": "2027-01-01T23:38:09+00:00",
    "history": [
+    {
+     "chapter": 241,
+     "at": "2027-01-01T23:38:09+00:00"
+    },
     {
      "chapter": 240,
      "at": "2026-12-25T22:55:45+00:00"
@@ -427,11 +431,15 @@
    "title": "The Top Dungeon Farmer",
    "url": "https://www.mangaupdates.com/series/fdbhhx7/the-top-dungeon-farmer",
    "type": "Manhwa",
-   "latest": 159,
+   "latest": 160,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i540009.jpg",
-   "changed_at": "2026-12-28T16:40:07+00:00",
+   "changed_at": "2027-01-01T23:38:09+00:00",
    "history": [
+    {
+     "chapter": 160,
+     "at": "2027-01-01T23:38:09+00:00"
+    },
     {
      "chapter": 159,
      "at": "2026-12-28T16:40:07+00:00"
@@ -1209,11 +1217,15 @@
    "title": "Reborn as the Enemy Prince",
    "url": "https://www.mangaupdates.com/series/m3eyfwm/reborn-as-the-enemy-prince",
    "type": "Manhwa",
-   "latest": 133,
+   "latest": 134,
    "completed": false,
    "cover": "https://cdn.mangaupdates.com/image/thumb/i498176.jpg",
-   "changed_at": "2026-12-25T22:55:45+00:00",
+   "changed_at": "2027-01-01T23:38:09+00:00",
    "history": [
+    {
+     "chapter": 134,
+     "at": "2027-01-01T23:38:09+00:00"
+    },
     {
      "chapter": 133,
      "at": "2026-12-25T22:55:45+00:00"
